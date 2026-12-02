@@ -39,31 +39,43 @@ export default function Home() {
                 </div>
                 <div className="flex flex-col gap-4 text-base leading-7">
                     <p>
-                        After graduating from the University at Buffalo (SUNY) in 2019 with a degree
-                        in Biomedical Sciences, I worked for several years in the healthcare industry
-                        as an EMT and medical assistant, and volunteered my time as a firefighter.
-                        I&apos;m passionate about helping others and giving back to my community.
+                        On an early winter morning in Buffalo, NY, my partner and I got a call about
+                        an accident on the highway. A car had hit black ice, tumbled off the road,
+                        and there were reports of several people inside. By the time we arrived, the
+                        police and fire crews had already shut down that stretch, so we had somewhere
+                        safe to work. With the firemen&apos;s help we lifted a young man out of an
+                        upside-down car. He was barely lucid and he said he couldn&apos;t feel his
+                        feet. We packaged him up and I drove to the hospital with lights and sirens
+                        blaring.
                     </p>
                     <p>
-                        My experience as a healthcare worker during the height of COVID, combined
-                        with my interest in EPIC&apos;s inter-facility healthcare software and my
-                        desire to impact the lives of more people, drove me to change careers.
+                        I didn&apos;t expect to see him again. A year later his family invited us to
+                        the hospital to meet him. The emergency spinal surgery had worked. He&apos;d
+                        been homeschooled for most of his senior year and was still on track to
+                        graduate high school. Working as an EMT, you almost never find out how a
+                        patient turned out. This was a rare opportunity for me to actually see the
+                        impact I had on someone&apos;s life.
                     </p>
                     <p>
-                        From a young age, I&apos;ve enjoyed learning about and using technology. I
-                        like keeping up with the latest innovations, discussing them with others, and
-                        tinkering with devices. I&apos;m a problem solver who loves flexing my
-                        creative muscles. Feel free to reach out if you&apos;d like to talk or work on
-                        a project together.
+                        I worked through all of COVID, racking up the patient care hours I needed for
+                        medical school. To be fair, it paid off. I was accepted to a few programs. I
+                        turned them down. Somewhere in there I got bitten by the software bug,
+                        starting with Epic&apos;s patient care record system. The UI looked like it
+                        was stuck in the 90s, but the thing worked: the same patient records followed
+                        me from the clinic to the ambulance to the hospital room. If I was treating
+                        someone who couldn&apos;t tell me anything about themselves, I could pull up
+                        their history and rule out half of what would have otherwise been a guess.
+                        That&apos;s when it clicked that a system can reach more people than I ever
+                        could, one call at a time.
                     </p>
                     <p>
-                        Today, I&apos;m a Senior Software Engineer at Bloomberg, building fleet-
-                        automation systems that help infrastructure teams safely operate at scale.
-                        My work has ranged from automated data pipelines to campaigns spanning
-                        thousands of machines, but I&apos;m consistently drawn to the same kind of
-                        problem: making complex work more reliable, observable, and easier for
-                        people to run. The instinct to help others that brought me to healthcare
-                        still shapes how I approach engineering.
+                        I&apos;m a Senior Software Engineer at Bloomberg now, building fleet
+                        automation that rolls changes out across more than several hundred thousand
+                        machines. What surprises people is how manual that work still is underneath.
+                        My team&apos;s job is to alleviate the toil and give it a paper trail, a
+                        schedule, and a way to stop before it takes down a network someone depends
+                        on. I still like taking someone&apos;s bad day and making it a little better.
+                        The someone is just different now.
                     </p>
                 </div>
                 <div>

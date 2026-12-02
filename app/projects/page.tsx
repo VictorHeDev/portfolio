@@ -15,10 +15,9 @@ export default function ProjectsPage() {
                         </h2>
                         <p className="text-sm text-zinc-500 dark:text-tokyonight-storm-comment">
                             Tinkering with self-hosted Docker services to marginally improve
-                            my life and to spark curiousity in tech outside of my regular 9-5.
-                            Aside from using my server as Network Attached Storage, I'm also
-                            building with local LLMs and diving deeper into the world of
-                            networking and Linux.
+                            my life and to spark curiosity in tech outside of my regular 9-5.
+                            It&apos;s also my NAS, a testbed for local LLMs, and where I learn
+                            networking the hard way.
                         </p>
                     </Link>
                     <Link
@@ -29,9 +28,9 @@ export default function ProjectsPage() {
                             Fleet Automation at Bloomberg
                         </h2>
                         <p className="text-sm text-zinc-500 dark:text-tokyonight-storm-comment">
-                            Leading Go- and Kafka-driven automation for 100,000+ machines
-                            — from replacing manual router upgrades to safely rolling out
-                            security campaigns across Bloomberg infrastructure.
+                            Six thousand routers, 3,000 engineer-days of manual SSH
+                            upgrades per quarter. Now it&apos;s a campaign that runs on a
+                            schedule.
                         </p>
                     </Link>
                     <Link
@@ -42,9 +41,9 @@ export default function ProjectsPage() {
                             Scaling ESG Scoring at Bloomberg
                         </h2>
                         <p className="text-sm text-zinc-500 dark:text-tokyonight-storm-comment">
-                            Three years turning a monthly, script-driven process into an
-                            automated pipeline scoring 15,000+ companies nightly — and
-                            rebuilding the country-level risk system on top of it.
+                            Monthly scripts for 3,000 companies became a nightly pipeline
+                            for 15,000. Then I rebuilt the country-level climate risk
+                            system on top of it.
                         </p>
                     </Link>
                     <Link
@@ -52,7 +51,7 @@ export default function ProjectsPage() {
                         className="rounded-md border border-current p-4 hover:opacity-70"
                     >
                         <h2 className="text-lg font-medium">
-                            App Academy — Learning to Ship
+                            Learning to Ship
                         </h2>
                         <p className="text-sm text-zinc-500 dark:text-tokyonight-storm-comment">
                             Three months, zero engineering background, three shipped

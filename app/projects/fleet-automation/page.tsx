@@ -12,13 +12,14 @@ export default function FleetAutomationPage() {
                 </div>
                 <div className="flex flex-col gap-4 text-base leading-7">
                     <p>
-                        After 3 years of building ESG data pipelines at Bloomberg, I
-                        transferred internally to the Fleet Automation Services team:
-                        infrastructure where the problem isn&apos;t only making a system
-                        work, but making it safe to roll out. I help build a Go-based
-                        orchestration platform spanning 7 services and more than 100,000
-                        machines, turning operational work into campaigns that are
-                        observable, predictable, and safe to run at scale.
+                        After 3 years of building ESG pipelines at Bloomberg, I sought
+                        different challenges. I landed on Fleet Automation Services, where the
+                        hard part isn&apos;t making a change work. It&apos;s making it safe to
+                        roll out. I arrived knowing Python, pandas, and nightly batches;
+                        nothing on the new team was any of those. I help build a Go-based
+                        orchestration platform of seven services, used to upgrade several
+                        hundred thousand machines, turning jobs that used to need an engineer
+                        watching into campaigns that run on a schedule.
                     </p>
                 </div>
                 <div className="flex flex-col gap-6">
@@ -28,32 +29,13 @@ export default function FleetAutomationPage() {
                         </h2>
                         <p className="text-base leading-7">
                             I led an expansion of the fleet automation platform to 6,000
-                            Juniper routers. Previously, quarterly upgrades required
-                            engineers to connect over SSH, sequence changes by hand, and
-                            remain available to diagnose problems — work that could add up
-                            to 3,000 engineer-days in a single cycle. With the networking
-                            teams, we translated that operational reality into scheduling
-                            rules that account for regional maintenance windows,
-                            dependencies, concurrency limits, and staged rollouts. The
-                            result is a process designed to reduce manual coordination
-                            and operator fatigue while keeping safety controls in the
-                            rollout itself.
-                        </p>
-                    </div>
-                    <div>
-                        <h2 className="text-xl font-semibold">
-                            Keeping fleet state current
-                        </h2>
-                        <p className="text-base leading-7">
-                            Fleet automation is a distributed-systems problem: eligibility,
-                            scheduling, ticketing, and reconciliation all need an accurate
-                            view of where a machine is in its lifecycle. I co-designed the
-                            Go platform&apos;s evolution from batch status recomputation
-                            toward Kafka-driven events, reducing stale state and the race
-                            conditions that follow from it. Not every workflow needs to be
-                            real-time, so the design keeps scheduled processing where it
-                            fits while using events where prompt feedback matters to the
-                            people responsible for the machines.
+                            Juniper routers, cutting an estimated 3,000 engineer-days from each
+                            quarterly cycle. Previously, upgrades required engineers to connect
+                            over SSH, type commands into a shell, and remain available to
+                            diagnose problems. With the networking teams, we translated that
+                            operational toil into scheduling rules covering regional
+                            maintenance windows, A-before-B dependencies, concurrency limits,
+                            and staged rollouts.
                         </p>
                     </div>
                     <div>
@@ -70,13 +52,26 @@ export default function FleetAutomationPage() {
                             >
                                 Digital Operational Resilience Act (DORA)
                             </a>{" "}
-                            spanning 60,000 machines and 6 infrastructure teams. The work
-                            extended fleet orchestration with multi-stage rollouts,
-                            telemetry-based prechecks, and campaign-specific scheduling
-                            constraints. Rather than treating a rollout as one large
-                            switch, the campaign advances through deliberate gates so
-                            teams can verify that a machine is ready before it moves
-                            forward.
+                            spanning 60,000 machines and 6 infrastructure teams. I extended
+                            fleet orchestration with multi-stage rollouts, telemetry-based
+                            prechecks before a machine could be scheduled, live notifications,
+                            and dashboards.
+                        </p>
+                    </div>
+                    <div>
+                        <h2 className="text-xl font-semibold">
+                            Replacing polling with event-driven architecture
+                        </h2>
+                        <p className="text-base leading-7">
+                            Fleet automation is a distributed-systems problem: eligibility,
+                            scheduling, ticketing, and reconciliation all need an accurate
+                            view of where a machine is in its lifecycle. I co-designed the Go
+                            platform&apos;s move from batch status recomputation to
+                            Kafka-driven events, which removed stale state and the race
+                            conditions that came with polling. Not every workflow needs to be
+                            real-time, so the design keeps scheduled processing where it fits
+                            and uses events where prompt feedback matters to the people
+                            responsible for the machines.
                         </p>
                     </div>
                     <div>
@@ -86,11 +81,16 @@ export default function FleetAutomationPage() {
                         <p className="text-base leading-7">
                             I&apos;ve led 2 fleet automation campaigns from infrastructure
                             requirements through technical proposals, architecture,
-                            implementation, and production support. That scope makes the
-                            work as much about communication and operational clarity as
-                            code: clear metrics and logging make production behavior
-                            understandable, while close partnership with the teams running
-                            the infrastructure makes the automation useful in practice.
+                            implementation, and production support. Most of that work happens
+                            in conversation: metrics and logging that make production behavior
+                            legible to people who don&apos;t live in the system, and close
+                            partnership with the teams running the infrastructure so the
+                            automation matches what they actually do.
+                        </p>
+                        <p className="mt-4 text-base leading-7">
+                            Two campaigns in, the thing I&apos;d tell the version of me who
+                            joined is that the design is the easy half. The rest is who has to
+                            agree, and what production looks like when it doesn&apos;t.
                         </p>
                     </div>
                 </div>
