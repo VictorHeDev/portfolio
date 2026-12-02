@@ -15,8 +15,8 @@ export default function ProjectsPage() {
                         </h2>
                         <p className="text-sm text-zinc-500 dark:text-tokyonight-storm-comment">
                             Tinkering with self-hosted Docker services to marginally improve
-                            my life and to spark curiousity in tech outside of my regular 9-5.
-                            Aside from using my server as Network Attached Storage, I'm also
+                            my life and to spark curiosity in tech outside of my regular 9-5.
+                            Aside from using my server as Network Attached Storage, I&apos;m also
                             building with local LLMs and diving deeper into the world of
                             networking and Linux.
                         </p>
